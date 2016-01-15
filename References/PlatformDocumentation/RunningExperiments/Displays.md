@@ -1,7 +1,7 @@
 
 # Displays
 
-GAMA allows modelers to [define several and several kinds of displays](https://github.com/gama-platform/gama/wiki/Content\Tutorials\LearnGAMLStepByStep\DefiningGUIExperiment\DefiningDisplaysGeneralities.md) in a [GUI experiment](https://github.com/gama-platform/gama/wiki/Content\Tutorials\LearnGAMLStepByStep\DefiningGUIExperiment.md):
+GAMA allows modelers to [define several and several kinds of displays](https://github.com/mazarsju/gama_doc_17/wiki\Tutorials\LearnGAMLStepByStep\DefiningGUIExperiment\DefiningDisplaysGeneralities.md) in a [GUI experiment](https://github.com/mazarsju/gama_doc_17/wiki\Tutorials\LearnGAMLStepByStep\DefiningGUIExperiment.md):
   * java 2D displays
   * OpenGL displays
 
