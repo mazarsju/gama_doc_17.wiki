@@ -19,7 +19,7 @@ Since the release of GAMA 1.7, with the new GAMA website, we have two contents:
 * [Website Generation Workflow](#website-generation-workflow)
   * [Website Database](#website-database)
   * [Loading the Database](#loading-the-database)
-* [Manage concepts keywords](#manage-concepts-keywords)
+* [Manage concept keywords](#manage-concept-keywords)
 
 ## Requirements
 
@@ -324,7 +324,7 @@ The markdown files are converted one by one into html format.
 * When a metadata **startConcept**/**endConcept** is found (syntax : [//]: # (beginAnchor|name_of_learning_concept)), the metadata is replaced with an anchor in the page (with an unique id), and the **AssociationWebpageConcept** table is updated.
 * When a metadata **keyword** is found (syntax :  [//]: # (keyword|name_of_keyword_category_name_of_keyword)), the metadata is replaced with an anchor in the page (with an unique id), and the **AssociationWebpageKeyword** table is updated (the **Keyword** and **AssociationKeywordCategory** are updated if the keyword does not exist yet in the table).
 
-## Manage concepts keywords
+## Manage concept keywords
 
 **ALL** the concepts must be declared in the "IConcept" java class. If you want to add a new concept, please check before if your the concept you want to add cannot be remplaced by one of the existing concept. If it is the case, you can add your word as if it was an **alias**, pointing to the existing concept. Note that all the alias are listed in the alias.txt file. If you realy think that the concept has to be added, please add it to the IConcept file, and also to (one or several) of the lists _CONCEPTS_NOT_FOR_GAML_REF_, _CONCEPTS_NOT_FOR_MODEL_LIBRARY_, _CONCEPTS_DEDICATED_TO_SYNTAX_ in the ConceptManager class if needed.
 
