@@ -1,11 +1,8 @@
 ## Projects
 
-**ANR ACTEUR (Cognitive Territorial Agent for the Study of Urban Dynamics and Risks)**
-
-**Date:** December 2014 - December 2018
-
-The use of agent-based models to study urban systems is booming for the last ten years. Some recent models propose to include cognitive agents, i.e. agents able to make complex reasoning, to improve the simulation realism. However, developing such models require high-level programming skills. The objective of this project is to develop a GAMA extension to help modelers to design cognitive agents. The project has also for ambition to develop a graphical editor to support model discussion between stakeholders (participatory modeling). The tool will be used for two case studies concerning La Réunion island urban evolution and the adaption to industrial hazards in Rouen.
-
+**ANR ACTEUR (Cognitive Territorial Agent for the Study of Urban Dynamics and Risks)**   
+**Date:** December 2014 - December 2018  
+The use of agent-based models to study urban systems is booming for the last ten years. Some recent models propose to include cognitive agents, i.e. agents able to make complex reasoning, to improve the simulation realism. However, developing such models require high-level programming skills. The objective of this project is to develop a GAMA extension to help modelers to design cognitive agents. The project has also for ambition to develop a graphical editor to support model discussion between stakeholders (participatory modeling). The tool will be used for two case studies concerning La Réunion island urban evolution and the adaption to industrial hazards in Rouen.   
 Link to the project page: http://acteur-anr.fr
 
 ![](http://acteur-anr.fr/img/diagram.png)
